@@ -1,6 +1,6 @@
 # Dopamin Simülatörü (Türkçe uyarlama)
 
-> Bu depo, Stefano Caronia'nın [Dopamine Simulator](https://github.com/stefanocaronia/dopamine-simulator) çalışmasının Türkçe uyarlamasıdır (MIT). Neyin değiştiği: [UYARLAMA.md](UYARLAMA.md). Aşağıdaki metin özgün README'dir.
+> Bu depo, Stefano Caronia'nın [Dopamine Simulator](https://github.com/stefanocaronia/dopamine-simulator) çalışmasının Türkçe uyarlamasıdır (MIT). [Canlı sayfa](https://hypothermia15.github.io/dopamin-simulatoru/). Neyin değiştiği: [UYARLAMA.md](UYARLAMA.md). Aşağıdaki metin özgün README'dir.
 
 ---
 

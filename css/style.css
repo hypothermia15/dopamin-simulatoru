@@ -2,11 +2,11 @@
   --bg:#070a12;--panel:#0c121d;--panel-2:#121b2a;--line:#1d2b3e;--line-2:#2a3d57;
   --text:#d9e3ef;--muted:#8697ad;--dim:#5b6c84;
   --dopa:#00ff88;--dead:#ff3355;--dat:#aa55ff;--comt:#ff8833;--vmat:#3388dd;--d2:#ffcc00;--active:#00e5ff;
-  --caff:#d2691e;--exer:#3cb371;--sleep:#8e6fd1;
+  --caff:#d2691e;--exer:#3cb371;--sleep:#8e6fd1;--doc-scale:1;
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{color-scheme:dark}
-body{background:radial-gradient(1100px 600px at 35% -10%,#0f1a2c 0%,var(--bg) 60%) fixed;color:var(--text);font-family:'Segoe UI',system-ui,-apple-system,'Noto Sans','Noto Sans CJK SC','Noto Sans Arabic',sans-serif;min-height:100vh;overflow-x:hidden}
+html{color-scheme:dark;overflow-x:clip}
+body{background:radial-gradient(1100px 600px at 35% -10%,#0f1a2c 0%,var(--bg) 60%) fixed;color:var(--text);font-family:'Segoe UI',system-ui,-apple-system,'Noto Sans','Noto Sans CJK SC','Noto Sans Arabic',sans-serif;min-height:100vh;overflow-x:clip}
 .page{width:min(100% - 24px,1380px);margin:0 auto;padding-bottom:20px}
 
 /* ── Header ── */
@@ -160,7 +160,8 @@ footer.credits .brand-name{color:var(--muted);font-weight:700;letter-spacing:.2p
 footer.credits .brand-name small{font-weight:600;color:var(--dim);margin-inline-start:2px}
 
 @media(max-width:960px){#app{grid-template-columns:1fr}#sidebar{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}}
-@media(max-width:600px){.top{flex-direction:column;align-items:stretch;gap:10px}.tools{align-self:flex-end}.logo{width:52px;height:52px}}
+@media(max-width:600px){.page{width:min(100% - 16px,1380px)}.top{flex-direction:column;align-items:stretch;gap:10px;padding:14px 0 8px}.tools{align-self:flex-end;flex-wrap:wrap;justify-content:flex-end}.logo{width:48px;height:48px}.toast,.toast[data-key=mode]{min-width:0;flex:1 1 100%}.doc section{padding:12px 14px 6px}.tabs{gap:4px}.tabs button{flex:1 1 0;justify-content:center;padding:8px 6px;font-size:.75rem;white-space:normal;text-align:center;line-height:1.25;gap:4px}}
+#font-btn{font-family:Georgia,serif;font-weight:700;letter-spacing:-.02em}
 
 /* ── Pagine (schede sotto il titolo) ── */
 .tabs{display:flex;gap:6px;border-bottom:1px solid var(--line);margin-bottom:14px;overflow-x:auto;scrollbar-width:none}
@@ -177,7 +178,8 @@ footer.credits .brand-name small{font-weight:600;color:var(--dim);margin-inline-
 .notice a,.doc a{color:var(--active);text-decoration:none;border-bottom:1px solid rgba(0,229,255,.35);cursor:pointer}
 .notice a:hover,.doc a:hover{border-bottom-color:var(--active)}
 /* Pagine di testo */
-.doc{max-width:880px;margin:0 auto;padding:6px 4px 20px;font-size:.93rem;line-height:1.6;color:#c3cfdd}
+.doc{max-width:880px;margin:0 auto;padding:6px 4px 20px;font-size:calc(.94rem * var(--doc-scale, 1));line-height:1.65;color:#c3cfdd}
+.tb{font-size:calc(.8rem * var(--doc-scale, 1));line-height:1.48}
 .doc .lead{font-size:1.02rem;color:var(--text);margin-bottom:18px}
 .doc section{margin-bottom:22px;padding:14px 18px 6px;border-radius:14px;border:1px solid var(--line);background:rgba(12,18,29,.6)}
 .doc h2{font-size:1.05rem;font-weight:800;color:#eef4fb;margin-bottom:8px;letter-spacing:-.005em}

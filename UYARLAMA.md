@@ -111,3 +111,7 @@ Yapılmayan: "ilaç tatili". Dayanak olacak bir kaynak taranmadı.
 ## Tıbbi uyarı
 
 Bu sayfa eğitim amaçlıdır. Tanı koymaz, tedavi önermez, hekim muayenesinin yerini tutmaz.
+
+## 7 Aralık 2026 Güncellemesi
+
+- Akademik kaynak gösterimi için `CITATION.cff` ve çevrimdışı çalışma için `manifest.webmanifest` + `sw.js` PWA desteği eklendi.

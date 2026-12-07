@@ -20,6 +20,7 @@
 <link rel="stylesheet" href="css/style.css?v=10">
   <meta name="robots" content="index, follow, noai, noimageai">
   <meta name="tdm-reservation" content="1">
+  <link rel="manifest" href="manifest.webmanifest">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -40,7 +41,7 @@
 </svg>
 <div class="page">
   <header class="top">
-    <a class="back-rehber" href="https://miracbarisusta.com/rehberler/" style="display:inline-flex;align-items:center;padding:5px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#d7e4f5;font-size:12px;font-weight:600;text-decoration:none;white-space:nowrap;margin-right:6px" title="Tüm rehberlere dön">← Rehberler</a>
+    <a class="back-rehber" href="https://github.com/hypothermia15#rehberler" style="display:inline-flex;align-items:center;padding:5px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#d7e4f5;font-size:12px;font-weight:600;text-decoration:none;white-space:nowrap;margin-right:6px" title="Tüm rehberlere dön">← Rehberler</a>
     <a class="brand" href="./" aria-label="Dopamine Simulator">
       <span class="logo"><svg viewBox="0 0 64 64" aria-hidden="true">
         <defs>
@@ -181,5 +182,6 @@
 <script src="js/main.js?v=9"></script>
 <script src="js/okuma-ek.js?v=1" defer></script>
   <script src="telif-koruma.js" data-telif-mod="tam" data-telif-sahip="Doç. Dr. Miraç Barış Usta" defer></script>
+  <script>if("serviceWorker"in navigator&&location.protocol.startsWith("http")){window.addEventListener("load",function(){navigator.serviceWorker.register("./sw.js").catch(function(){});});}</script>
 </body>
 </html>

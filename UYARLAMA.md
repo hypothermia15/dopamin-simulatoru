@@ -115,3 +115,4 @@ Bu sayfa eğitim amaçlıdır. Tanı koymaz, tedavi önermez, hekim muayenesinin
 ## 7 Aralık 2026 Güncellemesi
 
 - Akademik kaynak gösterimi için `CITATION.cff` ve çevrimdışı çalışma için `manifest.webmanifest` + `sw.js` PWA desteği eklendi.
+- Türkçe uyarlayan üst kutusuna (`js/uyarlama.js`) *"Bu ne · Kimin için · Nasıl kullanılır · Klinik sınırlar"* özeti ve mobil kontrol düğmelerine `≥ 42px` dokunma alanı iyileştirmesi eklendi (model sayıları ve öteki diller değişmedi).

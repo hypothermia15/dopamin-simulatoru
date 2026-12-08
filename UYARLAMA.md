@@ -116,3 +116,7 @@ Bu sayfa eğitim amaçlıdır. Tanı koymaz, tedavi önermez, hekim muayenesinin
 
 - Akademik kaynak gösterimi için `CITATION.cff` ve çevrimdışı çalışma için `manifest.webmanifest` + `sw.js` PWA desteği eklendi.
 - Türkçe uyarlayan üst kutusuna (`js/uyarlama.js`) *"Bu ne · Kimin için · Nasıl kullanılır · Klinik sınırlar"* özeti ve mobil kontrol düğmelerine `≥ 42px` dokunma alanı iyileştirmesi eklendi (model sayıları ve öteki diller değişmedi).
+
+## 8 Aralık 2026 Görsel Güncellemesi
+
+- Yalnızca Türkçe görünümdeki uyarlayan yönlendirme kutusuna (`assets/img/kapak-levha.jpg`) ve Open Graph paylaşım kartına (`og-image.png`) dopamin sinapsı ve sirkadiyen dengeyi simgeleyen botanik-bilimsel editoryal kapak levhası eklendi; özgün simülasyon tuvali ve öteki diller değişmedi.

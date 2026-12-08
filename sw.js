@@ -1,19 +1,20 @@
 'use strict';
-const CACHE = 'dopamin-simulatoru-v2';
+const CACHE = 'dopamin-simulatoru-v3';
 const CORE = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
   "./og-image.png",
+  "./assets/img/kapak-levha.jpg",
   "./karsilastir.html",
-  "./css/style.css?v=11",
+  "./css/style.css?v=12",
   "./js/util.js?v=9",
   "./i18n/tr.js?v=9",
   "./js/i18n.js?v=9",
   "./js/model.js?v=9",
   "./js/render.js?v=9",
   "./js/figures.js?v=9",
-  "./js/uyarlama.js?v=10",
+  "./js/uyarlama.js?v=11",
   "./js/ui.js?v=9",
   "./js/main.js?v=9",
   "./js/okuma-ek.js?v=1"

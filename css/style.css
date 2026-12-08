@@ -209,7 +209,10 @@ footer.credits .brand-name small{font-weight:600;color:var(--dim);margin-inline-
 .doc .kp span{padding:5px 10px;border-radius:999px;border:1px solid var(--line-2);background:rgba(18,27,42,.8);font-size:.82rem}
 
 /* ── Türkçe uyarlama: uyarlayanın notları (js/uyarlama.js) ── */
-.notice.adapt{border-color:rgba(255,226,122,.28);background:rgba(255,226,122,.06)}
+.notice.adapt{border-color:rgba(255,226,122,.28);background:rgba(255,226,122,.06);align-items:center}
+.notice.adapt .adapt-sim-copy{flex:1 1 320px}
+.notice.adapt .adapt-kapak{flex:0 0 184px;width:184px;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:8px;border:1px solid rgba(255,226,122,.32);background:#faf5e9}
+@media(max-width:680px){.notice.adapt{flex-wrap:wrap}.notice.adapt .adapt-kapak{flex:1 1 100%;width:100%;max-width:300px;margin-top:4px}}
 .notice.adapt[hidden],.adapt-mini[hidden],#adapt-credit[hidden],#adapt-sep[hidden]{display:none}
 .adapt-mini{margin:10px 0 0;padding:8px 10px;border-radius:8px;border:1px solid rgba(255,226,122,.22);background:rgba(255,226,122,.05);font-size:.72rem;line-height:1.45;color:var(--muted)}
 .adapt-mini b{color:#d9e3ef}

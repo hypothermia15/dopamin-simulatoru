@@ -38,7 +38,7 @@ h1{font-size:clamp(1.55rem,2.6vw,2.35rem);line-height:1.08;font-weight:800;lette
 body.kid #btn-nic,body.kid #btn-can,body.kid #btn-alc,body.kid #btn-coc,body.kid #btn-met,body.kid #card-meds,body.kid #mphdose-wrap,body.kid #card-mech{display:none}
 .pu .fill.auto{background:rgba(126,224,160,.2)}.pu .fill.up{background:rgba(255,184,107,.2)}.pu .fill.iron{background:rgba(201,162,122,.22)}
 /* gömülü çalışma (karsilastir.html içindeki çerçeveler): yalnızca sahne ve durum kartları */
-body.gomulu .top,body.gomulu .tabs,body.gomulu .notice,body.gomulu #sidebar,body.gomulu footer,body.gomulu #adapt-credit,body.gomulu #adapt-sep{display:none!important}
+body.gomulu .top,body.gomulu .tabs,body.gomulu .notice,body.gomulu #sidebar,body.gomulu footer,body.gomulu #adapt-credit,body.gomulu #adapt-sep,body.gomulu #at-search-modal,body.gomulu .at-presets{display:none!important}
 body.gomulu #app{grid-template-columns:1fr}
 body.gomulu{background:var(--bg)}
 .ctrl.dose{margin:-2px 0 10px;padding:0 4px}

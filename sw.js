@@ -1,5 +1,5 @@
 'use strict';
-const CACHE = 'dopamin-simulatoru-v5';
+const CACHE = 'dopamin-simulatoru-v6';
 const CORE = [
   "./",
   "./index.html",
@@ -7,7 +7,7 @@ const CORE = [
   "./og-image.png",
   "./assets/img/kapak-levha.jpg",
   "./karsilastir.html",
-  "./css/style.css?v=12",
+  "./css/style.css?v=13",
   "./css/atlas-tr.css?v=2",
   "./css/karsilastir.css?v=3",
   "./js/util.js?v=9",

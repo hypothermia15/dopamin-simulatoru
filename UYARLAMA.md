@@ -120,3 +120,13 @@ Bu sayfa eğitim amaçlıdır. Tanı koymaz, tedavi önermez, hekim muayenesinin
 ## 8 Aralık 2026 Görsel Güncellemesi
 
 - Yalnızca Türkçe görünümdeki uyarlayan yönlendirme kutusuna (`assets/img/kapak-levha.jpg`) ve Open Graph paylaşım kartına (`og-image.png`) dopamin sinapsı ve sirkadiyen dengeyi simgeleyen botanik-bilimsel editoryal kapak levhası eklendi; özgün simülasyon tuvali ve öteki diller değişmedi.
+
+## 11 Aralık 2026: Türkçe Nörobiyoloji & Klinik Atlası Genişletmesi (v4.0 TR)
+
+- **Özgün fizik ve çok dilli yapı korundu:** `js/model.js`, `js/render.js`, `js/figures.js` ve 11 dil sözlüğü (`i18n/*.js`) değiştirilmedi; `node tests/run.js` (iki farklı tohumla `162/162`) tüm denetimlerden geçmeye devam eder. Yeni atlas katmanı yalnızca dil Türkçeyken ve gömülü olmayan tam sayfada (`!GOMULU`) görünür.
+- **1 Tıkla 6 Canlı Öğretim Senaryosu (`js/atlas-tr.js`):** Tuvalin hemen üstüne *DEHB · Sıkıcı Ödev (%15)*, *DEHB + Metilfenidat (DAT1)*, *Uyku Borcu + Kafein Maskesi*, *Kolay Ödüller & D2 Toleransı*, *Aripiprazol Kısmi Agonizm (Klinik)* ve *Otoreseptör Freni (Klinik)* hazır deney düğmeleri ve anlık "Şu an kanvasta ne izliyorsunuz?" açıklama şeridi eklendi; `karsilastir.html` sekme çubuğuna doğrudan taşındı.
+- **3 Yeni Türkçe Atlas Sekmesi:**
+  - **`4 Yolak & Yaş`:** Mezolimbik, Mezokortikal, Nigrostriatal ve Tuberoinfundibuler dopamin yolaklarının fizyolojik rolü, fazla/düşük sinyal tablosu, psikofarmakoloji bağlantısı (striatum–PFK ayrımı vurgulanarak) + 5 dönemli yaşam boyu olgunlaşma şeridi (`5–10`, `11–14`, `15–19`, `20–49`, `50+`; simülatöre tek tıkla yaş uygulama).
+  - **`Klinik Vakalar (6)`:** Poliklinik ve asistan semineri için 6 vaka (*Ödev vs oyun*, *Uyku + kafein*, *Metilfenidat doz/geri tepme*, *Atomoksetin/guanfasin*, *İlk atak psikoz & D2 penceresi/aripiprazol*, *Otoreseptör + uzun süreli D2 + ferritin*); her vakadan tek tıkla canlı simülasyonu açan köprü.
+  - **`Kaynakça (26 DOI)`:** Mevcut 22 doğrulanmış kaynağa 4 güncel 2024–2026 PubMed kaynağı eklendi (Carter 2026 `10.1111/apa.70826`, Nourredine 2026 `10.1016/S2215-0366(26)00091-X`, Xian 2025 `10.1017/S0033291725102158`, Faraone 2024 `10.1038/s41572-024-00495-0`); tüm 26 DOI ve PMID 11 Aralık 2026'da NCBI PubMed üzerinden doğrulandı.
+- **Okuma Teması (Koyu / Açık / Sepya) & `/` Anlık Arama:** Okuma ve atlas sekmeleri için Açık/Sepya/Koyu tema seçici (`dopa-doc-theme-v1`), `/` veya `Ctrl+K` anlık arama modalı eklendi; satır içi Service Worker betiği `js/okuma-ek.js` içine taşındı (`sw.js` `dopamin-simulatoru-v4`).

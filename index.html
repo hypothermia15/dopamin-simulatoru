@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" data-doc-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dopamin Simülatörü</title>
+<title>Dopamin Simülatörü — Nörobiyoloji ve Klinik Atlası</title>
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hypothermia15.github.io/dopamin-simulatoru/">
 <link rel="canonical" href="https://hypothermia15.github.io/dopamin-simulatoru/">
@@ -12,15 +12,34 @@
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="tr_TR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="Dopamin Simülatörü: bir dopamin sinapsının etkileşimli, eğitim amaçlı simülasyonu. DEHB ve nörotipik beyin, uyaran, uyku borcu, kafein, ilaç, egzersiz ve kolay ödüller. Stefano Caronia’nın Dopamine Simulator çalışmasının Türkçe uyarlaması.">
-<meta property="og:title" content="Dopamin Simülatörü">
-<meta property="og:description" content="Dopaminin molekül molekül çalışmasını izleyin: salınım, reseptörler, geri alım, geri dönüşüm, tolerans.">
+<meta name="description" content="Dopamin Simülatörü — Nörobiyoloji ve Klinik Atlası: molekül molekül dopamin sinapsı, 6 canlı öğretim senaryosu, 4 anatomik dopamin yolağı, yaşam boyu olgunlaşma ekseni, 6 klinik vaka, yan yana karşılaştırma ve 26 PubMed-doğrulanmış DOI. Stefano Caronia’nın Dopamine Simulator çalışmasının Doç. Dr. Miraç Barış Usta tarafından genişletilmiş Türkçe uyarlaması.">
+<meta property="og:title" content="Dopamin Simülatörü — Nörobiyoloji ve Klinik Atlası">
+<meta property="og:description" content="Dopaminin molekül molekül çalışmasını izleyin: 6 hazır deney, 4 dopamin yolağı, 6 klinik vaka, yan yana karşılaştırma ve 26 doğrulanmış DOI.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a1422'/%3E%3Ccircle cx='32' cy='32' r='18' fill='%2300ff88' opacity='.25'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%2300ff88'/%3E%3C/svg%3E">
 <meta name="theme-color" content="#070a12">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
 <link rel="stylesheet" href="css/style.css?v=12">
-  <meta name="robots" content="index, follow, noai, noimageai">
-  <meta name="tdm-reservation" content="1">
-  <link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/atlas-tr.css?v=1">
+<meta name="robots" content="index, follow, noai, noimageai">
+<meta name="tdm-reservation" content="1">
+<link rel="manifest" href="manifest.webmanifest">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["MedicalWebPage", "LearningResource"],
+  "name": "Dopamin Simülatörü — Nörobiyoloji ve Klinik Atlası",
+  "description": "Molekül molekül dopamin sinaps simülasyonu, 6 hazır canlı öğretim senaryosu, 4 anatomik dopamin yolağı, 5 yaş dönemi olgunlaşma ekseni, 6 klinik vaka, yan yana karşılaştırma ve 26 PubMed-doğrulanmış DOI.",
+  "url": "https://hypothermia15.github.io/dopamin-simulatoru/",
+  "inLanguage": "tr",
+  "dateModified": "2026-12-11",
+  "author": {
+    "@type": "Person",
+    "name": "Doç. Dr. Miraç Barış Usta"
+  }
+}
+</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -62,6 +81,12 @@
       <span class="brand-text"><h1 data-i18n="h.title"></h1><p class="sub" data-i18n="h.sub"></p></span>
     </a>
     <div class="tools">
+      <button class="kid-btn" id="at-search-btn" type="button" title="Atlasta ara (/ veya Ctrl+K)" aria-label="Atlasta ara">🔍 Ara</button>
+      <div class="theme-seg" id="doc-theme-wrap" role="group" aria-label="Okuma sekmeleri teması" title="Okuma ve atlas sekmeleri teması">
+        <button type="button" data-doc-theme-opt="dark" aria-pressed="true" title="Koyu tema">☾</button>
+        <button type="button" data-doc-theme-opt="light" aria-pressed="false" title="Açık okuma teması">☀</button>
+        <button type="button" data-doc-theme-opt="sepia" aria-pressed="false" title="Sepya okuma teması">◐</button>
+      </div>
       <button class="kid-btn" id="font-btn" type="button" aria-pressed="false" title="Okuma yazı boyutu">Aa</button>
       <button class="kid-btn" id="simple-btn" type="button" aria-pressed="false" data-tip="simple"><span class="ki" aria-hidden="true">◐</span><span data-i18n="simple.btn"></span></button>
       <button class="kid-btn" id="kid-btn" type="button" aria-pressed="false" data-tip="kid"><span class="ki" aria-hidden="true">🧒</span><span data-i18n="kid.btn"></span></button>
@@ -75,12 +100,17 @@
     <button type="button" role="tab" data-page="sim" aria-selected="true"><span class="ti">🧪</span><span data-i18n="pg.sim"></span></button>
     <button type="button" role="tab" data-page="mech" aria-selected="false"><span class="ti">📖</span><span data-i18n="pg.mech"></span></button>
     <button type="button" role="tab" data-page="bio" aria-selected="false"><span class="ti">🔬</span><span data-i18n="pg.bio"></span></button>
+    <button type="button" role="tab" data-page="yolak" class="tr-only-tab" aria-selected="false"><span class="ti">🧭</span><span>4 Yolak &amp; Yaş</span></button>
+    <button type="button" role="tab" data-page="vaka" class="tr-only-tab" aria-selected="false"><span class="ti">🩺</span><span>Klinik Vakalar (6)</span></button>
+    <button type="button" role="tab" data-page="kaynak" class="tr-only-tab" aria-selected="false"><span class="ti">📚</span><span>Kaynakça (26 DOI)</span></button>
+    <a class="tab-ext tr-only-tab" href="karsilastir.html" title="İki koşulu aynı seed ile yan yana karşılaştır">⇄ Yan Yana (9 Deney) ↗</a>
   </nav>
   <section class="pg" id="page-sim">
     <div class="notice"><span class="ni" aria-hidden="true">ℹ️</span><span data-i18n="notice"></span></div>
     <div class="notice adapt" id="adapt-sim" hidden></div>
     <main id="app">
       <div id="stage">
+        <div class="at-presets" id="atlas-presets" hidden></div>
         <div id="canvas-wrap">
           <canvas id="c"></canvas>
           <button id="btn-pause" data-tip="pause"><svg class="ic-pause" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2.5" width="3.6" height="11" rx="1"/><rect x="9.4" y="2.5" width="3.6" height="11" rx="1"/></svg><svg class="ic-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.2 2.6v10.8L13.4 8z"/></svg></button>
@@ -151,14 +181,29 @@
   </section>
   <section class="pg doc" id="page-mech" hidden></section>
   <section class="pg doc" id="page-bio" hidden></section>
+  <section class="pg at-page" id="page-yolak" hidden></section>
+  <section class="pg at-page" id="page-vaka" hidden></section>
+  <section class="pg at-page" id="page-kaynak" hidden></section>
   <footer class="credits">
-    <span class="brand-name">Dopamine Simulator <small>v3.8 · TR</small></span>
+    <span class="brand-name">Dopamine Simulator <small>v3.8 · TR Atlas v4.0</small></span>
     <span class="sep">·</span>
     <a href="https://github.com/stefanocaronia/dopamine-simulator" target="_blank" rel="noopener"><svg class="fi" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span data-i18n="footer.github"></span></a>
     <span class="sep" id="adapt-sep" hidden>·</span>
     <span id="adapt-credit" hidden></span>
   </footer>
 </div>
+
+<div id="at-search-modal" class="at-search-modal" role="dialog" aria-modal="true" aria-label="Atlasta ara" hidden>
+  <div class="at-sb-panel">
+    <div class="at-sb-top">
+      <input id="at-search-input" type="search" placeholder="Senaryo, yolak, yaş, klinik vaka veya DOI ara (örn. aripiprazol, Kapur, uyku, mezokortikal)..." autocomplete="off" spellcheck="false">
+      <button type="button" class="at-mini-btn" id="at-search-close">Kapat</button>
+    </div>
+    <div id="at-search-results" class="at-sb-results" role="listbox" aria-label="Arama sonuçları"></div>
+    <p class="at-sb-hint">Kısayol: <code>/</code> veya <code>Ctrl+K</code> ile açın, <code>Esc</code> ile kapatın.</p>
+  </div>
+</div>
+
 <div id="tip"></div>
 <script src="js/util.js?v=9"></script>
 <script src="i18n/tr.js?v=9"></script>
@@ -177,11 +222,11 @@
 <script src="js/model.js?v=9"></script>
 <script src="js/render.js?v=9"></script>
 <script src="js/figures.js?v=9"></script>
-<script src="js/uyarlama.js?v=11"></script>
-<script src="js/ui.js?v=9"></script>
+<script src="js/uyarlama.js?v=12"></script>
+<script src="js/ui.js?v=10"></script>
+<script src="js/atlas-tr.js?v=1"></script>
 <script src="js/main.js?v=9"></script>
-<script src="js/okuma-ek.js?v=1" defer></script>
-  <script src="telif-koruma.js" data-telif-mod="tam" data-telif-sahip="Doç. Dr. Miraç Barış Usta" defer></script>
-  <script>if("serviceWorker"in navigator&&location.protocol.startsWith("http")){window.addEventListener("load",function(){navigator.serviceWorker.register("./sw.js").catch(function(){});});}</script>
+<script src="js/okuma-ek.js?v=2" defer></script>
+<script src="telif-koruma.js" data-telif-mod="tam" data-telif-sahip="Doç. Dr. Miraç Barış Usta" defer></script>
 </body>
 </html>

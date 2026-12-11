@@ -1,11 +1,21 @@
 > [!TIP]
-> **Canlı Uygulama (GitHub Pages):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/dopamin-simulatoru/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
+> **Canlı Uygulama (GitHub Pages):** [**Simülatörü ve Atlası Aç →**](https://hypothermia15.github.io/dopamin-simulatoru/) · **Yan Yana Karşılaştırma:** [9 Hazır Deney →](https://hypothermia15.github.io/dopamin-simulatoru/karsilastir.html) · **Tüm 29 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
 
-# Dopamin Simülatörü (Türkçe uyarlama)
+# Dopamin Simülatörü — Nörobiyoloji ve Klinik Atlası (v4.0 TR)
 
 [![Dopamin Simülatörü](og-image.png)](https://hypothermia15.github.io/dopamin-simulatoru/)
 
-> Bu depo, Stefano Caronia'nın [Dopamine Simulator](https://github.com/stefanocaronia/dopamine-simulator) çalışmasının Türkçe uyarlamasıdır (MIT). [Canlı sayfa](https://hypothermia15.github.io/dopamin-simulatoru/). Neyin değiştiği: [UYARLAMA.md](UYARLAMA.md). Aşağıdaki metin özgün README'dir.
+> Bu depo, Stefano Caronia'nın [Dopamine Simulator](https://github.com/stefanocaronia/dopamine-simulator) çalışmasının (v3.8, MIT) Doç. Dr. Miraç Barış Usta tarafından genişletilmiş Türkçe **Nörobiyoloji ve Klinik Atlası** uyarlamasıdır. Özgün model fiziği, 11 dil sözlüğü ve `162/162` birim testi eksiksiz korunmuştur. Neyin değiştiği: [UYARLAMA.md](UYARLAMA.md).
+
+## Türkçe Atlas Katmanında Neler Var?
+
+- **1 Tıkla 6 Canlı Öğretim Senaryosu:** *DEHB · Sıkıcı Ödev*, *DEHB + Metilfenidat (DAT1)*, *Uyku Borcu + Kafein Maskesi*, *Kolay Ödüller & D2 Toleransı*, *Aripiprazol Kısmi Agonizm* ve *Otoreseptör Freni* tuval üstünden tek tıkla başlatılır.
+- **4 Anatomik Dopamin Yolağı & Yaşam Boyu Olgunlaşma Ekseni:** Mezolimbik, Mezokortikal, Nigrostriatal ve Tuberoinfundibuler yolaklar + `5–100` yaş 5 dönemlik olgunlaşma şeridi.
+- **6 Klinik & Seminer Vaka Senaryosu:** Poliklinik ve asistan eğitimine yönelik 6 vaka; her vakadan tek tıkla ilgili sinaptik düzeneği canlı simülatörde açma köprüsü.
+- **Yan Yana Eşleştirilmiş Karşılaştırma (`karsilastir.html`):** Aynı seed ile 9 hazır karşılaştırma ve son 10 saniyelik canlı Δ tablosu.
+- **26 PubMed-Doğrulanmış DOI Kaynakça, `/` Anlık Arama & Açık/Sepya/Koyu Okuma Teması:** Tümü çevrimdışı PWA (`sw.js`) ve sıfır kişisel veri kaydıyla çalışır.
+
+> *Aşağıdaki metin özgün İngilizce README'dir.*
 
 ---
 

@@ -10,6 +10,36 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - run: node tests/run.js
       # a second seed: expectations must not depend on the random stream
       - run: node tests/run.js --seed=7
+      - name: Turkish Atlas JS, 26 DOI and Privacy Check
+        run: |
+          node --check js/atlas-tr.js
+          node --check js/okuma-ek.js
+          node --check js/uyarlama.js
+          node --check js/ui.js
+          node --check sw.js
+          python3 - <<'PY'
+          import json, re
+          from pathlib import Path
+          root = Path('.')
+          json.loads((root / 'manifest.webmanifest').read_text(encoding='utf-8'))
+          idx = (root / 'index.html').read_text(encoding='utf-8')
+          for m in re.finditer(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', idx, re.S):
+              json.loads(m.group(1))
+          assert not re.findall(r'<script(?![^>]*src=)(?![^>]*application/ld\+json)[^>]*>', idx), 'Inline script found'
+          atlas = (root / 'js/atlas-tr.js').read_text(encoding='utf-8')
+          dois = re.findall(r"doi:\s*'(10\.[^']+)'", atlas)
+          pmids = re.findall(r"pmid:\s*'(\d+)'", atlas)
+          assert len(dois) == 26 and len(set(dois)) == 26, f'Expected 26 unique DOIs, got {len(dois)}'
+          assert len(pmids) == 26 and len(set(pmids)) == 26, f'Expected 26 unique PMIDs, got {len(pmids)}'
+          for fn in ['index.html', 'js/atlas-tr.js', 'js/uyarlama.js']:
+              txt = (root / fn).read_text(encoding='utf-8')
+              assert not re.search(r'\b(OÇY|PCEs?)\b', txt), f'Forbidden OÇY/PCE in {fn}'
+              assert '2027' not in txt, f'Future year 2027 in {fn}'
+          print('OK: 26 unique PubMed DOIs, zero inline scripts, and Turkish Atlas verified.')
+          PY

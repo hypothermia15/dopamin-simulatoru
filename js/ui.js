@@ -278,7 +278,7 @@ function setKidMode(on){
 
 // ───────────────────────── Pagine (Simulazione / Come funziona / Modello e realtà) ─────────────────────────
 let page='sim';
-const PAGES=['sim','mech','bio'];
+const PAGES=['sim','mech','bio','yolak','vaka','kaynak'];
 // Le pagine di testo sono sequenze di sezioni nel dizionario: <prefisso>.lead, poi <prefisso>.N.t (titolo) e <prefisso>.N.b (corpo HTML)
 function renderDocs(){
   for(const [id,pre] of [['page-mech','mech'],['page-bio','bio']]){

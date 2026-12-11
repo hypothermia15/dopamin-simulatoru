@@ -33,6 +33,7 @@ function renderAdaptNotes(){
   set('adapt-mech',kidMode?'':ADAPT.mechCard);
   set('adapt-credit',ADAPT.credit);
   const sep=document.getElementById('adapt-sep');if(sep)sep.hidden=!tr;
+  if(typeof window.syncTurkishAtlas==='function')window.syncTurkishAtlas();
   if(!tr)return;
   const mech=document.getElementById('page-mech');
   if(mech&&!mech.querySelector('.adapt-sec')){

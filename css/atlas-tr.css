@@ -293,6 +293,7 @@ body.gomulu .at-presets { display: none !important; }
 .at-doi:hover { border-color: var(--at-accent); text-decoration: underline; }
 
 /* Anlık Arama Modalı */
+[hidden], .at-search-modal[hidden], .at-presets[hidden], .theme-seg[hidden] { display: none !important; }
 .at-search-modal {
   position: fixed; inset: 0; z-index: 95;
   background: rgba(7, 10, 18, 0.72); backdrop-filter: blur(5px);

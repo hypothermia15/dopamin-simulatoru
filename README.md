@@ -1,9 +1,9 @@
 > [!TIP]
-> **Canlı Uygulama (GitHub Pages):** [**Simülatörü ve Atlası Aç →**](https://hypothermia15.github.io/dopamin-simulatoru/) · **Yan Yana Karşılaştırma:** [9 Hazır Deney →](https://hypothermia15.github.io/dopamin-simulatoru/karsilastir.html) · **Tüm 29 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
+> **Sitede:** [miracbarisusta.com/dopamin-simulatoru](https://miracbarisusta.com/dopamin-simulatoru/) · **GitHub Pages (en güncel sürüm):** [**Simülatörü ve Atlası Aç →**](https://hypothermia15.github.io/dopamin-simulatoru/) · **Yan Yana Karşılaştırma:** [9 Hazır Deney →](https://hypothermia15.github.io/dopamin-simulatoru/karsilastir.html) · **Tüm 29 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
 
 # Dopamin Simülatörü — Nörobiyoloji ve Klinik Atlası (v4.0 TR)
 
-[![Dopamin Simülatörü](og-image.png)](https://hypothermia15.github.io/dopamin-simulatoru/)
+[![Dopamin Simülatörü](og-image.png)](https://miracbarisusta.com/dopamin-simulatoru/)
 
 > Bu depo, Stefano Caronia'nın [Dopamine Simulator](https://github.com/stefanocaronia/dopamine-simulator) çalışmasının (v3.8, MIT) Doç. Dr. Miraç Barış Usta tarafından genişletilmiş Türkçe **Nörobiyoloji ve Klinik Atlası** uyarlamasıdır. Özgün model fiziği, 11 dil sözlüğü ve `162/162` birim testi eksiksiz korunmuştur. Neyin değiştiği: [UYARLAMA.md](UYARLAMA.md).
 

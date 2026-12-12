@@ -57,6 +57,8 @@ Every number is chosen to be visible, not measured. What the model does and what
 ## License
 [MIT](LICENSE) © 2026 Stefano Caronia. Use it, modify it, embed it: just keep the copyright notice.
 
+Üst lisans (özgün yazılım, MIT): [LICENSE](LICENSE); Türkçe uyarlama içeriğinin telif bildirimi: [NOTICE.md](NOTICE.md).
+
 ## Development notes
 
 Developed with the help of AI coding agents. Everything is designed, reviewed and tested by the project's human maintainer.

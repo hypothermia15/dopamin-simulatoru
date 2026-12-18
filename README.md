@@ -1,5 +1,5 @@
 > [!TIP]
-> **Sitede:** [miracbarisusta.com/dopamin-simulatoru](https://miracbarisusta.com/dopamin-simulatoru/) · **GitHub Pages (en güncel sürüm):** [**Simülatörü ve Atlası Aç →**](https://hypothermia15.github.io/dopamin-simulatoru/) · **Yan Yana Karşılaştırma:** [9 Hazır Deney →](https://hypothermia15.github.io/dopamin-simulatoru/karsilastir.html) · **Tüm 29 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
+> **Sitede:** [miracbarisusta.com/dopamin-simulatoru](https://miracbarisusta.com/dopamin-simulatoru/) · **GitHub Pages (en güncel sürüm):** [**Simülatörü ve Atlası Aç →**](https://hypothermia15.github.io/dopamin-simulatoru/) · **Yan Yana Karşılaştırma:** [9 Hazır Deney →](https://hypothermia15.github.io/dopamin-simulatoru/karsilastir.html) · **Tüm 30 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
 
 # Dopamin Simülatörü — Nörobiyoloji ve Klinik Atlası (v4.0 TR)
 

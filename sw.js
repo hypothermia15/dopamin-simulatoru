@@ -1,5 +1,5 @@
 'use strict';
-const CACHE = 'dopamin-simulatoru-v6';
+const CACHE = 'dopamin-simulatoru-v7';
 const CORE = [
   "./",
   "./index.html",
